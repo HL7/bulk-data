@@ -53,7 +53,7 @@
             ({{site.data.stringsBase[include.lang]['FromNormative'] | replace: "%NORMVER%", site.data.pages[localPage].normativeVersion}})
           {% endif %}
           {% if site.data.resources[resource_].status.standards-status-support %}
-            <span title="{{site.data.resources[resource_].status.standards-status-support | markdownify}}">*</span>
+            <span title="{{site.data.resources[resource_].status.standards-status-support | markdownify | strip_html | strip | escape}}">*</span>
           {% endif %}
         {% else %}
           {{site.data.resources[resource_].status.status}}
@@ -69,7 +69,7 @@
       <td>
         <a href="{{site.data.info.fmm-definition}}">{{site.data.stringsBase[include.lang]['MaturityLevel']}}</a>: {{site.data.resources[resource_].status.fmm}}
         {% if site.data.resources[resource_].status.fmmSource or site.data.resources[resource_].status.fmm-support %}
-          <span title="{{site.data.resources[resource_].status.fmmSource}}{{site.data.resources[resource_].status.fmm-support | markdownify }}">*</span>
+          <span title="{{site.data.resources[resource_].status.fmmSource}}{{site.data.resources[resource_].status.fmm-support | markdownify | strip_html | strip | escape }}">*</span>
         {% endif %}
       </td>
 {% endif %}
