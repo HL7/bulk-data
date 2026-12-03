@@ -4,6 +4,8 @@ Id: BulkDataManifest
 Title: "Bulk Data Manifest"
 Description: "Logical model describing a standard format to provide links to FHIR Bulk Data files and related metadata."
 * ^status = #active
+* ^extension[+].url = "http://hl7.org/fhir/tools/StructureDefinition/json-suppress-resourcetype"
+* ^extension[=].valueBoolean = true
 * ^extension[+].url = $fmm
 * ^extension[=].valueInteger = 5
 * ^jurisdiction = $m49.htm#001 "World"

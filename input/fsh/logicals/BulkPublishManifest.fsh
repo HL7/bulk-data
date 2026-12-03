@@ -4,6 +4,8 @@ Id: BulkPublishManifest
 Title: "Bulk Publish Manifest"
 Description: "Logical model describing the manifest returned by a $bulk-publish endpoint. Extends BulkDataManifest with fields to advertise a Data Provider's update cadence and support pending-based incremental update chains."
 * ^status = #active
+* ^extension[+].url = "http://hl7.org/fhir/tools/StructureDefinition/json-suppress-resourcetype"
+* ^extension[=].valueBoolean = true
 * ^extension[+].url = $fmm
 * ^extension[=].valueInteger = 2
 * ^jurisdiction = $m49.htm#001 "World"
