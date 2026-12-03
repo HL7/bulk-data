@@ -24,7 +24,7 @@ Description: "Logical model describing the manifest returned by a $bulk-publish 
 * output.url ^definition = "The absolute path to the file. The format of the file SHOULD match the outputFormat element in this manifest when that element is populated."
 * deleted ^definition = "References to files identifying resources that the Data Provider is requesting the Data Consumer to remove from its local dataset. See [Deleted Resources](publish.html#deleted-resources)."
 
-* link 0..1
+* link 0..*
 * link ^short = "Next manifest page or update-chain marker"
 * link ^definition = "When present, a single link with relation `next` points to another manifest page, an incremental update manifest page, or a pending or closed update-chain marker."
 * link.url ^short = "Next manifest page or marker URL"
