@@ -112,7 +112,7 @@ RuleSet: ExportParam_includeAssociatedData
   * type = #Coding
   * binding
     * strength = #extensible
-    * valueSet = Canonical(IncludeAssociatedDataValueSet)
+    * valueSet = "http://terminology.hl7.org/ValueSet/include-associated-data"
 
 RuleSet: ExportParam_typeFilter
 * parameter[+]

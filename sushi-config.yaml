@@ -194,12 +194,8 @@ resources:
         valueCode: application/json
       - url: http://hl7.org/fhir/tools/StructureDefinition/implementationguide-resource-logical
         valueCanonical: http://hl7.org/fhir/uv/bulkdata/StructureDefinition/BulkSubmitStatusManifest
-  ValueSet/include-associated-data:
-    name: Include Associated Data Value Set
   ValueSet/submission-status:
     name: Submission Status Value Set
-  CodeSystem/include-associated-data:
-    name: Include Associated Data Code System
 
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
