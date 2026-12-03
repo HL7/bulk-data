@@ -15,6 +15,10 @@ No definition could be found for URL value 'http://hl7.org/fhir/StructureDefinit
 # 12. The 'path-image-source' IG parameter is added by the HL7 base IG template, but is not yet defined in the published FHIR Tools IG (hl7.fhir.uv.tools 1.3.0) ig-parameters code system. This parameter is not set in this IG's source.
 %'path-image-source'%
 
+# 13. Bulk Publish uses the fragment-only URLs `#pending` and `#closed` as defined values for link.url in manifests. These are valid URLs, but the validator treats a bare fragment as a reference to a target in the same document.
+The URL value '#pending' is invalid because there is no matching target
+The URL value '#closed' is invalid because there is no matching target
+
 
 # Warnings
 
