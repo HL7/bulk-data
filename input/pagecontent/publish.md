@@ -2,7 +2,7 @@
 
 The Bulk Publish operation is intended to be used by developers at organizations that aim to interoperate by sharing large FHIR datasets. It defines the application programming interfaces (APIs) through which a Data Consumer may retrieve FHIR bulk data files from a Data Provider. These files may be provided at an open endpoint, or may require the Data Consumer to authenticate and authorize access to retrieve the data.
 
-The Bulk Publish API does not require a FHIR server implementation, and Data Providers may implement it using a simple HTTP server that returns a Bulk Publish manifest in response to GET requests at a path that ends in `/$bulk-publish`, and a set of HTTP endpoints that serve the bulk data files referenced from that manifest.
+The Bulk Publish API does not require a FHIR server implementation, and Data Providers may implement it using a simple HTTP server that returns a Bulk Publish manifest in response to GET requests at a path that ends in `/$bulk-publish`, and a set of HTTP endpoints that serve the bulk data files referenced from that manifest. A Data Provider, including one that does not implement a FHIR server, SHOULD serve a CapabilityStatement at `[base]/metadata` whose `instantiates` includes [`http://hl7.org/fhir/uv/bulkdata/CapabilityStatement/bulk-publish`](CapabilityStatement-bulk-publish.html), so that Data Consumers can programmatically discover that the Bulk Publish operation is supported at that base URL (see [Conformance and Publication](index.html#conformance-and-publication)).
 
 For a high-level comparison of Bulk Export, Bulk Submit, and Bulk Publish, see [Choosing a Bulk Operation](index.html#choosing-a-bulk-operation).
 
@@ -37,7 +37,6 @@ GET `[base]/$bulk-publish`
 - A Data Consumer SHOULD include an `Accept` header of `application/json`.
 - A Data Consumer SHOULD include the conditional request HTTP header `If-None-Match` with each request when it has a previously received `ETag` value to avoid retrieving data when nothing has changed since the last request. Data Providers MAY support the use of this header.
 - When the `If-None-Match` value matches the current `ETag`, a Data Provider MAY return `304 Not Modified`.
-- A Data Provider that declares conformance with this operation SHOULD serve a CapabilityStatement at `[base]/metadata` whose `instantiates` includes `http://hl7.org/fhir/uv/bulkdata/CapabilityStatement/bulk-publish` (see [Conformance and Publication](index.html#conformance-and-publication)).
 
 #### Response - Manifest
 

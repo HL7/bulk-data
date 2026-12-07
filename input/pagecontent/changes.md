@@ -24,6 +24,7 @@
 * Updated Bulk Export kick-off parameters.
   - Removed the `experimental` label from the `_elements` and `includeAssociatedData` parameters.
   - Changed the `includeAssociatedData` parameter type to a `Coding` from a `code`.
+  - Moved the `includeAssociatedData` code system and value set to HL7 Terminology (THO), with canonical URLs `http://terminology.hl7.org/CodeSystem/include-associated-data` and `http://terminology.hl7.org/ValueSet/include-associated-data`.
   - Changed the default `includeAssociatedData` behavior: when the parameter is omitted, no additional resources are included as a result of this parameter, so Provenance resources are no longer included by default unless they are part of the Data Provider's default export dataset or are requested using `_type`. Previously, when no provenance-related value was specified, Data Providers were required to include all available Provenance resources targeting resources in the Patient compartment for patient-level requests, and all available Provenance resources for system-level requests, unless `_type` excluded Provenance.
   - Changed the `_type` and `organizeOutputBy` parameter types to `uri`, with an extensible binding to the FHIR resource types value set.
 

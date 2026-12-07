@@ -4,6 +4,8 @@ Id: BulkSubmitStatusManifest
 Title: "Bulk Submit Status Manifest"
 Description: "Logical model describing the status manifest returned by a Data Consumer in response to a $bulk-submit-status polling request. Extends BulkDataManifest with a submissionId linking the manifest to the originating submission, and a manifestUrl on output and outcome items linking them back to the Data Provider's submitted manifests."
 * ^status = #active
+* ^extension[+].url = "http://hl7.org/fhir/tools/StructureDefinition/json-suppress-resourcetype"
+* ^extension[=].valueBoolean = true
 * ^extension[+].url = $fmm
 * ^extension[=].valueInteger = 2
 * ^jurisdiction = $m49.htm#001 "World"
