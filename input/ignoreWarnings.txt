@@ -19,6 +19,9 @@ No definition could be found for URL value 'http://hl7.org/fhir/StructureDefinit
 The URL value '#pending' is invalid because there is no matching target
 The URL value '#closed' is invalid because there is no matching target
 
+# 14. In rendered manifest examples, IG Publisher 3.0.9 links elements inherited from the AsyncManifest logical model to the AsyncManifest page using the child model's path (e.g., StructureDefinition-AsyncManifest.html#BulkDataManifest.transactionTime), so the anchor does not exist. This is fixed in the IG Publisher source (https://github.com/HL7/fhir-ig-publisher/pull/1506), and the links will resolve once the next IG Publisher version is released, at which point this entry can be removed.
+%The link 'StructureDefinition-AsyncManifest.html#Bulk%
+
 
 # Warnings
 
