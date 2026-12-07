@@ -16,25 +16,28 @@ The URL value '#closed' is invalid because there is no matching target
 # 04. In rendered manifest examples, IG Publisher 3.0.9 links elements inherited from the AsyncManifest logical model to the AsyncManifest page using the child model's path (e.g., StructureDefinition-AsyncManifest.html#BulkDataManifest.transactionTime), so the anchor does not exist. This is fixed in the IG Publisher source (https://github.com/HL7/fhir-ig-publisher/pull/1506), and the links will resolve once the next IG Publisher version is released, at which point this entry can be removed.
 %The link 'StructureDefinition-AsyncManifest.html#Bulk%
 
+# 05. The includeAssociatedData code system and value set have moved to HL7 Terminology (THO) and are in the THO CI build (https://build.fhir.org/ig/HL7/UTG/), but not yet in a published THO release. These references will resolve when the next THO release is published.
+%A definition could not be found for Canonical URL 'http://terminology.hl7.org/ValueSet/include-associated-data'%
+
 
 # Warnings
 
-# 05. An inline example is provided in the extension description
+# 06. An inline example is provided in the extension description
 WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/uv/bulkdata/StructureDefinition/operation-not-supported'): The Implementation Guide contains no examples for this extension
 
 
 # Information
 
-# 06. This extension is defined in the Expression type, not in this IG
+# 07. This extension is defined in the Expression type, not in this IG
 The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|%
 
-# 07. Group profile - this code system is inherited from the base FHIR Group resource
+# 08. Group profile - this code system is inherited from the base FHIR Group resource
 Reference to draft CodeSystem http://hl7.org/fhir/group-type|4.0.1%
 
-# 08. Submission Status Value Set intentionally constrains the FHIR R4 event-status code system for the Bulk Submit submissionStatus parameter. The draft status is inherited from the base FHIR terminology.
+# 09. Submission Status Value Set intentionally constrains the FHIR R4 event-status code system for the Bulk Submit submissionStatus parameter. The draft status is inherited from the base FHIR terminology.
 Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1%
 
-# 09. We have not implemented the Requirements resource nor marked these as conformance clauses in this version, but will consider this as a future enhancement.
+# 10. We have not implemented the Requirements resource nor marked these as conformance clauses in this version, but will consider this as a future enhancement.
 %The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause%
 %The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause%
 
