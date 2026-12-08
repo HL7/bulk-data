@@ -2,7 +2,7 @@
 
 # Errors
 
-# 01. The binary-content-model extension (http://hl7.org/fhir/StructureDefinition/binary-content-model) was approved for the FHIR Extensions Pack in FHIR-59964 and will be included in the next publication of the Extensions Pack.
+# 01. The binary-content-model extension (http://hl7.org/fhir/StructureDefinition/binary-content-model) was approved for the FHIR Extensions Pack in FHIR-59964.
 The extension http://hl7.org/fhir/StructureDefinition/binary-content-model could not be found so is not allowed here
 No definition could be found for URL value 'http://hl7.org/fhir/StructureDefinition/binary-content-model'
 
